@@ -21,7 +21,7 @@ setup(
         "pandas",
         "scikit-learn>=0.18.1,<0.20",
         "xgboost==0.72.1",
-        "lightgbm==2.2.2",
+        "lightgbm==4.7.0",
         "deap",
         "bitstring",
     ],
